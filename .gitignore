@@ -1,0 +1,52 @@
+# Entorno virtual
+.venv/
+venv/
+
+# Salidas de PyInstaller / Compilaciones
+build/
+dist/
+*.spec
+*.pkg
+
+# Imágenes de prueba y modelos pesados generados localmente
+alertas_pendientes/
+alertas_guardadas/
+
+# Credenciales y caché del proxy local del mapa (NUNCA subir)
+.env
+**/.env
+firewatch-project-mapa/cache/
+__pycache__/
+*.db
+
+# Archivo histórico del mapa (SQLite + exportaciones); se comparte copiando el archivo, no por git
+firewatch-project-mapa/data/
+
+# Carpeta del compañero: credenciales (clave de cuenta de servicio de Google) y datos pesados (NUNCA subir)
+Parte de mi compañero/*.json
+Parte de mi compañero/*.zip
+Parte de mi compañero/*.csv
+
+# Datos de entrenamiento (pesados; el notebook puede traer claves)
+Datas/
+Parte de mi compa*ero/*.ipynb
+
+Videos de prueba/
+
+firewatch-project-camara/alertas_pendientes/
+firewatch-project-camara/alertas_enviadas/
+firewatch-project-camara/alertas_rechazadas/
+firewatch-project-camara/cameras_config.json
+
+# Archivos con claves o notas sensibles (NUNCA subir)
+claves_encontradas.md
+**/claves_encontradas.md
+
+# Notebooks que contienen el token de datospararesiliencia.cl (NUNCA subir, estén donde estén)
+**/entreno-model-prediccion.ipynb
+**/open_meteo_bueno.ipynb
+
+# Certificados HTTPS del backend: la llave privada NUNCA se sube
+firewatch-project-backend/certs/
+*.pem
+*.key

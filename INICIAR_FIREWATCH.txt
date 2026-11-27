@@ -1,0 +1,305 @@
+=====================================================================
+ FIREWATCH - COMO INSTALAR Y ENCENDER TODO (version corta)
+=====================================================================
+
+Como usar este archivo:
+  - Se usa PowerShell (Windows). Una ventana por programa.
+  - PARTE A se hace UNA SOLA VEZ (instalar). PARTE B se hace cada vez
+    que se quiere usar el sistema (encender).
+  - Copiar y pegar los comandos tal cual, en orden, sin saltarse pasos.
+  - Todas las rutas parten desde la carpeta raiz del proyecto: FireWatch
+  - La guia larga con explicaciones esta en GUIA_MONTAJE_DEMO.md
+
+
+=====================================================================
+ PARTE 0 - ANTES DE EMPEZAR: QUE TIENE QUE EXISTIR
+=====================================================================
+
+[ ] Python 3 instalado. Comprobar:           python --version
+    (usar la misma version que Nicolas; compararlas)
+[ ] El proyecto bajado:                      git pull
+[ ] Carpeta  models\  con estos dos archivos (NO vienen en Git, los pasa Nicolas):
+        models\modelo_a_fire.onnx
+        models\modelo_b_smoke.onnx
+[ ] Carpeta  Videos de prueba\  con el video  Fuego1.mp4  (NO viene en Git)
+[ ] Carpeta  firewatch-project-mapa\data\bomberos\  (NO viene en Git, la pasa Nicolas)
+[ ] Las dos claves que pasa Nicolas por mensaje privado:
+        FIRMS_MAP_KEY  (NASA)
+        TOMTOM_KEY     (TomTom)
+[ ] Internet (para el clima, los satelites y el trafico).
+    En la demo usar el HOTSPOT del celular, no la red del instituto.
+
+Si falta algo de esta lista, NO seguir: avisar a Nicolas.
+
+
+=====================================================================
+ PARTE A - INSTALACION (UNA SOLA VEZ)
+=====================================================================
+
+---------------------------------------------------------------------
+ A1. BACKEND (el centro del sistema)
+---------------------------------------------------------------------
+Ventana 1 de PowerShell:
+
+    cd firewatch-project-backend
+    python -m venv .venv
+    .\.venv\Scripts\Activate.ps1
+    pip install -r requirements.txt
+    pip install rapidocr-onnxruntime
+    copy .env.example .env
+    notepad .env
+
+En el Bloc de notas, BORRAR TODO lo que traiga y dejar SOLO estas 5 lineas
+(poner la clave de admin que quieras, de 10 o mas caracteres, y pegar las
+dos claves que paso Nicolas):
+
+    FIREWATCH_DB=data/backend.db
+    FIREWATCH_UPLOADS=data/alertas
+    ADMIN_PASSWORD=ELIGE_UNA_CLAVE_DE_10_O_MAS_CARACTERES
+    FIRMS_MAP_KEY=PEGAR_AQUI_LA_CLAVE_DE_NASA
+    TOMTOM_KEY=PEGAR_AQUI_LA_CLAVE_DE_TOMTOM
+
+IMPORTANTE: NO escribir ninguna linea que diga FIREWATCH_CORS. Si existe,
+la app del celular dice "No hay conexion con el servidor".
+
+Guardar el archivo (Ctrl+S) y cerrar el Bloc de notas.
+ANOTAR la clave de admin que pusiste: se necesita despues.
+
+Primer arranque (esto crea el usuario "admin" con esa clave):
+
+    $env:FIREWATCH_PROXY_CONFIAR="1"
+    python -m app.servidor
+
+Tiene que decir que escucha en http://127.0.0.1:8100.
+DEJAR ESTA VENTANA ABIERTA.
+
+Probar en el navegador:
+    http://localhost:8100/salud           -> debe decir ok
+    http://localhost:8100/publico/estado  -> debe decir {"firms":true,"trafico":true,"cerca":true}
+Si algo sale false: falta una clave en el .env o la carpeta de bomberos.
+
+
+---------------------------------------------------------------------
+ A2. REGISTRAR LA CAMARA Y SACAR SU CLAVE
+---------------------------------------------------------------------
+Con el backend corriendo (ventana 1 abierta):
+
+ 1) Abrir en el navegador:  http://localhost:8100/docs
+ 2) Abrir  POST /login  ->  "Try it out"  y enviar:
+        {"username": "admin", "password": "LA_CLAVE_QUE_PUSISTE_EN_ADMIN_PASSWORD"}
+    Copiar el valor de "token" de la respuesta.
+ 3) Arriba a la derecha, boton "Authorize": pegar el token y aceptar.
+ 4) Abrir  POST /camaras  ->  "Try it out"  y enviar:
+        {"camara_id": "cam_1", "nombre": "cam_1"}
+ 5) Copiar el valor de "clave" de la respuesta.
+    ATENCION: esa clave se muestra UNA SOLA VEZ. Pegarla de inmediato
+    en el paso A3. Si se pierde, hay que registrar otra camara (cam_2).
+
+
+---------------------------------------------------------------------
+ A3. CAMARA (lee el video y detecta fuego y humo)
+---------------------------------------------------------------------
+Ventana 2 de PowerShell:
+
+    cd firewatch-project-camara
+    python -m venv .venv
+    .\.venv\Scripts\Activate.ps1
+    pip install -r requirements.txt
+    copy .env.example .env
+    notepad .env
+
+Dejar el .env asi (con la clave del paso A2):
+
+    FIREWATCH_API_URL=http://localhost:8100
+    FIREWATCH_KEY_CAM_1=PEGAR_AQUI_LA_CLAVE_DE_LA_CAMARA
+
+Guardar y cerrar. Luego:
+
+    python main_multicamera.py
+
+En el panel: boton "Agregar" -> "Archivo / URL":
+    Fuente:     la ruta del video, ej.  C:\...\FireWatch\Videos de prueba\Fuego1.mp4
+    Nombre:     cam_1            (tiene que ser igual al del paso A2)
+    Ubicacion:  Plaza de Armas, Santiago   (-33.4372, -70.6506)
+
+El panel debe decir "Backend: conectado".
+Si dice "clave rechazada": la clave del .env esta mal copiada.
+
+
+---------------------------------------------------------------------
+ A4. ESCRITORIO (la pantalla del operador)
+---------------------------------------------------------------------
+Ventana 3 de PowerShell:
+
+    cd firewatch-project-desktop
+    python -m venv .venv
+    .\.venv\Scripts\Activate.ps1
+    pip install -r requirements.txt
+    python main.py
+
+Iniciar sesion con:  admin  y la clave de ADMIN_PASSWORD.
+(No necesita .env: busca el backend solo en http://127.0.0.1:8100)
+
+
+---------------------------------------------------------------------
+ A5. MAPA 3D (simulacion de propagacion y rutas)
+---------------------------------------------------------------------
+Ventana 4 de PowerShell (no necesita instalar paquetes):
+
+    cd firewatch-project-mapa
+    copy .env.example .env
+    notepad .env
+
+Pegar las MISMAS claves de NASA y TomTom:
+
+    FIRMS_MAP_KEY=PEGAR_AQUI_LA_CLAVE_DE_NASA
+    TOMTOM_KEY=PEGAR_AQUI_LA_CLAVE_DE_TOMTOM
+
+(Las lineas DMC_USUARIO y DMC_TOKEN son opcionales; se pueden dejar vacias.)
+Guardar y cerrar. Luego:
+
+    python server.py
+
+Abrir  http://localhost:8080
+En el panel "Alertas" iniciar sesion con  admin  (sin eso el boton M2 no anda).
+
+
+---------------------------------------------------------------------
+ A6. USUARIO DE PRUEBA PARA LA APP DEL CELULAR
+---------------------------------------------------------------------
+Hacerlo DESPUES de haber arrancado el backend al menos una vez (A1).
+Con el backend corriendo, abrir una ventana nueva de PowerShell (no usar la del backend):
+
+    cd firewatch-project-backend
+    .\.venv\Scripts\Activate.ps1
+    python tools\crear_ciudadano_demo.py
+
+Crea el usuario  demo  con la clave  demo-firewatch-1
+(sirve para mostrar la app sin hacer el registro con carnet en vivo).
+
+
+---------------------------------------------------------------------
+ A7. TUNEL PARA EL CELULAR (instalar una sola vez)
+---------------------------------------------------------------------
+Ventana nueva de PowerShell:
+
+    winget install Cloudflare.cloudflared
+
+Despues CERRAR esa ventana y abrir una NUEVA (si no, no reconoce el comando).
+
+
+=====================================================================
+ PARTE B - ENCENDER TODO (CADA VEZ QUE SE USA)
+=====================================================================
+Antes de empezar: notebook y celular conectados al MISMO hotspot.
+Cada programa va en SU PROPIA ventana de PowerShell, en este orden.
+
+ --- VENTANA 1: BACKEND (siempre primero) ---
+    cd firewatch-project-backend
+    .\.venv\Scripts\Activate.ps1
+    $env:FIREWATCH_PROXY_CONFIAR="1"
+    python -m app.servidor
+
+ --- VENTANA 2: TUNEL (para que el celular llegue al notebook) ---
+    cloudflared tunnel --url http://localhost:8100
+    (si no lo reconoce, usar:
+     & "C:\Program Files (x86)\cloudflared\cloudflared.exe" tunnel --url http://localhost:8100 )
+
+    Muestra una direccion  https://algo-raro.trycloudflare.com
+    COPIARLA. Cambia CADA VEZ que se reinicia el tunel.
+    (El error final de "DNS local resolver" es normal si dice
+     "Registered tunnel connection".)
+
+ --- CELULAR ---
+    En la app, pantalla de inicio de sesion -> "Servidor" -> pegar la
+    direccion del tunel (SIN "/" al final) -> guardar.
+    Entrar con:  demo  /  demo-firewatch-1
+
+ --- VENTANA 3: ESCRITORIO (operador) ---
+    cd firewatch-project-desktop
+    .\.venv\Scripts\Activate.ps1
+    python main.py
+    Entrar con  admin  y la clave de ADMIN_PASSWORD.
+
+ --- VENTANA 4: CAMARA ---
+    cd firewatch-project-camara
+    .\.venv\Scripts\Activate.ps1
+    python main_multicamera.py
+    Dejar el video cargado como cam_1, SIN iniciarlo hasta que
+    toque esa parte de la demo.
+
+ --- VENTANA 5: MAPA 3D ---
+    cd firewatch-project-mapa
+    python server.py
+    Abrir  http://localhost:8080  e iniciar sesion con admin en "Alertas".
+
+ --- MAPA PUBLICO (lo sirve el backend, no hay que encender nada mas) ---
+    http://localhost:8100/mapa/
+
+ --- ANTES DE PRESENTAR: LIMPIAR ALERTAS VIEJAS ---
+    En una ventana nueva:
+    cd firewatch-project-backend
+    .\.venv\Scripts\Activate.ps1
+    python tools\limpiar_pendientes.py
+    (pide la clave de admin; marca las pendientes viejas como resueltas)
+
+
+=====================================================================
+ PARA APAGAR
+=====================================================================
+En cada ventana de PowerShell: Ctrl+C, y despues cerrar la ventana.
+Cerrar el backend al final.
+
+
+=====================================================================
+ SI ALGO FALLA (LO MAS FRECUENTE)
+=====================================================================
+"ModuleNotFoundError" (bcrypt, fastapi, customtkinter, cv2...)
+    -> No se activo el entorno. En esa ventana correr primero:
+       .\.venv\Scripts\Activate.ps1
+       y si sigue, instalar de nuevo:  pip install -r requirements.txt
+
+La app del celular dice "No hay conexion con el servidor"
+    -> El tunel se reinicio y la direccion cambio: pegar la nueva.
+    -> O el .env del backend tiene una linea FIREWATCH_CORS: borrarla y
+       reiniciar el backend.
+    -> Probar en el navegador del celular:  <direccion-del-tunel>/publico/estado
+
+El escritorio dice "No hay conexion con el servidor FireWatch"
+    -> El backend no esta corriendo (ventana 1) o no es http://127.0.0.1:8100.
+
+La camara dice "clave rechazada"
+    -> FIREWATCH_KEY_CAM_1 mal copiada en firewatch-project-camara\.env.
+       Registrar la camara otra vez como cam_2 (paso A2) y usar
+       FIREWATCH_KEY_CAM_2 en el .env y cam_2 como nombre en el panel.
+
+La camara no encuentra los modelos
+    -> Falta la carpeta  models\  con los dos .onnx (ver PARTE 0).
+
+El registro de ciudadano dice 503
+    -> Falta el OCR:  pip install rapidocr-onnxruntime  (con el .venv del
+       backend activo) y reiniciar el backend.
+
+"cloudflared no se reconoce"
+    -> Abrir una ventana NUEVA de PowerShell, o usar la ruta completa.
+
+Se perdio la clave de admin
+    -> Cerrar el backend, borrar  firewatch-project-backend\data\backend.db
+       y arrancar de nuevo (se crea todo de cero: repetir A2 y A6).
+
+PowerShell no deja activar el entorno ("la ejecucion de scripts esta
+deshabilitada")
+    -> Una sola vez, en esa ventana:
+       Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+
+
+=====================================================================
+ DIRECCIONES CON TODO ENCENDIDO
+=====================================================================
+    Backend (documentacion):  http://localhost:8100/docs
+    Mapa publico:             http://localhost:8100/mapa/
+    Mapa 3D:                  http://localhost:8080
+    Estado de las claves:     http://localhost:8100/publico/estado
+
+NO subir nunca a Git ni compartir: los archivos .env, la base de datos
+(*.db) ni las claves.

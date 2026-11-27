@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#14181f">
+<title>FireWatch · Mapa público</title>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/maplibre-gl/4.7.1/maplibre-gl.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="map" aria-label="Mapa de incendios"></div>
+
+<header class="barra">
+  <div class="marca"><span class="llama" aria-hidden="true"></span><b>FireWatch</b><span class="sub">Mapa público de incendios</span></div>
+  <div class="acciones">
+    <div class="seg" role="group" aria-label="Vista del mapa">
+      <button id="v2d" class="on" type="button" aria-pressed="true">2D</button>
+      <button id="v3d" type="button" aria-pressed="false">3D</button>
+    </div>
+    <button id="btn-chile" type="button" class="suave">Chile</button>
+    <button id="btn-panel" type="button" class="suave solo-movil">Capas</button>
+  </div>
+</header>
+
+<aside id="panel" class="panel" aria-label="Capas y focos">
+  <section>
+    <h2>Incendios confirmados <span id="n-focos" class="cuenta">0</span></h2>
+    <p class="nota" id="nota-focos">Un foco aparece aquí cuando un operador revisa la imagen de una cámara y confirma que es un incendio.</p>
+    <ul id="lista-focos" class="lista"></ul>
+  </section>
+
+  <section id="cercanias" hidden>
+    <h2>Cerca de este foco</h2>
+    <div id="cercanias-cuerpo" class="nota"></div>
+  </section>
+
+  <section>
+    <h2>Capas</h2>
+    <label class="fila"><input type="checkbox" id="c-focos" checked><span class="pt rojo"></span>Incendios confirmados</label>
+    <label class="fila"><input type="checkbox" id="c-firms" checked><span class="pt naranja"></span>Focos de calor de la NASA <small id="est-firms"></small></label>
+    <label class="fila"><input type="checkbox" id="c-trafico"><span class="pt traf"></span>Tráfico en vivo <small id="est-trafico"></small></label>
+    <label class="fila"><input type="checkbox" id="c-cerca" checked><span class="pt azul"></span>Estaciones y grifos cercanos al foco</label>
+    <p class="nota" id="est-actualizado"></p>
+  </section>
+
+  <section class="aviso">
+    <b>Información referencial.</b> No reemplaza a los organismos de emergencia. Si ves un incendio llama al
+    <b>132</b> (Bomberos) o al <b>130</b> (CONAF, incendios forestales).
+    <p class="nota">Un foco de calor satelital no siempre es un incendio: puede ser una quema agrícola o una fuente industrial.
+    Mapa © OpenStreetMap, OpenFreeMap · Focos NASA FIRMS · Tráfico © TomTom.</p>
+  </section>
+</aside>
+
+<div id="aviso-red" class="toast" hidden></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/maplibre-gl/4.7.1/maplibre-gl.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

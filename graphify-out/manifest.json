@@ -1,0 +1,896 @@
+{
+  "Claude outputs/e2e_backend.py": {
+    "mtime": 1792552789.0298657,
+    "seen": 1794120419.3591979,
+    "ast_hash": "6aa2f3dcc98ad9414fbef6f45032d730",
+    "semantic_hash": "6aa2f3dcc98ad9414fbef6f45032d730"
+  },
+  "FireMap/app.js": {
+    "mtime": 1792868558.2679121,
+    "seen": 1794120419.3591979,
+    "ast_hash": "a6748eca3f5d5390d25b236bfef0ae1f",
+    "semantic_hash": "a6748eca3f5d5390d25b236bfef0ae1f"
+  },
+  "demo.ps1": {
+    "mtime": 1793640037.1065104,
+    "seen": 1794120419.3591979,
+    "ast_hash": "4078da650ab11607128aa709e53a40eb",
+    "semantic_hash": "4078da650ab11607128aa709e53a40eb"
+  },
+  "evaluacion_modelos/comparar_resultados.py": {
+    "mtime": 1792106701.1660626,
+    "seen": 1794120419.3591979,
+    "ast_hash": "fa41f14fbd1dbfe3e6e881ee96794255",
+    "semantic_hash": "fa41f14fbd1dbfe3e6e881ee96794255"
+  },
+  "evaluacion_modelos/descargar_datasets.py": {
+    "mtime": 1791847991.5269554,
+    "seen": 1794120419.3591979,
+    "ast_hash": "b652a1b49738b36a2052a363ad31dac1",
+    "semantic_hash": "b652a1b49738b36a2052a363ad31dac1"
+  },
+  "evaluacion_modelos/evaluar_modelos.py": {
+    "mtime": 1792106700.7682035,
+    "seen": 1794120419.3591979,
+    "ast_hash": "5b25c66fccf0563d0d82bced892fd08f",
+    "semantic_hash": "5b25c66fccf0563d0d82bced892fd08f"
+  },
+  "evaluacion_modelos/exportar_640.py": {
+    "mtime": 1792106701.5485682,
+    "seen": 1794120419.3591979,
+    "ast_hash": "2e6a9da7bdf49835cf5335a58ca7e886",
+    "semantic_hash": "2e6a9da7bdf49835cf5335a58ca7e886"
+  },
+  "evaluacion_modelos/test_evaluacion.py": {
+    "mtime": 1792106927.0663092,
+    "seen": 1794120419.3591979,
+    "ast_hash": "afd6b44aade93d6fd741baff39d676ed",
+    "semantic_hash": "afd6b44aade93d6fd741baff39d676ed"
+  },
+  "firewatch-project-backend/app/__init__.py": {
+    "mtime": 1791477750.1307187,
+    "seen": 1794120419.3591979,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "firewatch-project-backend/app/carnet.py": {
+    "mtime": 1792869542.1323147,
+    "seen": 1794120419.3591979,
+    "ast_hash": "19faddcf2fe0ff86f340f3203ee807b4",
+    "semantic_hash": "19faddcf2fe0ff86f340f3203ee807b4"
+  },
+  "firewatch-project-backend/app/ciudadanos.py": {
+    "mtime": 1792869938.1106021,
+    "seen": 1794120419.3591979,
+    "ast_hash": "c13c0ea3d32d13755ff2206ce22c1872",
+    "semantic_hash": "c13c0ea3d32d13755ff2206ce22c1872"
+  },
+  "firewatch-project-backend/app/db.py": {
+    "mtime": 1792869542.4112577,
+    "seen": 1794120419.3591979,
+    "ast_hash": "186022f8f830d771fae137bc72628703",
+    "semantic_hash": "186022f8f830d771fae137bc72628703"
+  },
+  "firewatch-project-backend/app/fire_features.py": {
+    "mtime": 1792096230.468821,
+    "seen": 1794120419.3591979,
+    "ast_hash": "4de477297a57921c47f32c8a628068ff",
+    "semantic_hash": "4de477297a57921c47f32c8a628068ff"
+  },
+  "firewatch-project-backend/app/m2.py": {
+    "mtime": 1792096564.2776656,
+    "seen": 1794120419.3591979,
+    "ast_hash": "d9973ac0bc8240ac9912fb5a3afc6237",
+    "semantic_hash": "d9973ac0bc8240ac9912fb5a3afc6237"
+  },
+  "firewatch-project-backend/app/main.py": {
+    "mtime": 1792869542.7478664,
+    "seen": 1794120419.3591979,
+    "ast_hash": "be2d3fc3a54bd4fa16505b5ead6ea8df",
+    "semantic_hash": "be2d3fc3a54bd4fa16505b5ead6ea8df"
+  },
+  "firewatch-project-backend/app/publico.py": {
+    "mtime": 1792868558.5565536,
+    "seen": 1794120419.3591979,
+    "ast_hash": "f9d1db907836f7f73e6fbff07d88ce18",
+    "semantic_hash": "f9d1db907836f7f73e6fbff07d88ce18"
+  },
+  "firewatch-project-backend/app/reportes.py": {
+    "mtime": 1792100210.2164955,
+    "seen": 1794120419.3591979,
+    "ast_hash": "af2a0eee02ba63e6da34ab895e166c28",
+    "semantic_hash": "af2a0eee02ba63e6da34ab895e166c28"
+  },
+  "firewatch-project-backend/app/security.py": {
+    "mtime": 1791477751.3396163,
+    "seen": 1794120419.3591979,
+    "ast_hash": "4e56b0600cdb9db05a47febec8aaa198",
+    "semantic_hash": "4e56b0600cdb9db05a47febec8aaa198"
+  },
+  "firewatch-project-backend/app/servidor.py": {
+    "mtime": 1792100210.6175857,
+    "seen": 1794120419.3591979,
+    "ast_hash": "7e7c5a4b181b6df8777dcc4d8cf3a1b4",
+    "semantic_hash": "7e7c5a4b181b6df8777dcc4d8cf3a1b4"
+  },
+  "firewatch-project-backend/models/m2/modelo_M2_final.json": {
+    "mtime": 1792096234.3388693,
+    "seen": 1794120419.3591979,
+    "ast_hash": "8b1fa1e43771d103b6590bf12347f6c5",
+    "semantic_hash": "8b1fa1e43771d103b6590bf12347f6c5"
+  },
+  "firewatch-project-backend/tests/carnet_sintetico.py": {
+    "mtime": 1792869543.29993,
+    "seen": 1794120419.3591979,
+    "ast_hash": "f7671d9f9d270ca228d7429ab0a83dcd",
+    "semantic_hash": "f7671d9f9d270ca228d7429ab0a83dcd"
+  },
+  "firewatch-project-backend/tests/test_api.py": {
+    "mtime": 1792091429.081986,
+    "seen": 1794120419.3591979,
+    "ast_hash": "c312923f061079af3e97c17aa299fd70",
+    "semantic_hash": "c312923f061079af3e97c17aa299fd70"
+  },
+  "firewatch-project-backend/tests/test_ciudadanos.py": {
+    "mtime": 1792869938.410087,
+    "seen": 1794120419.3591979,
+    "ast_hash": "d6655ddde15580b42065480fe93001d3",
+    "semantic_hash": "d6655ddde15580b42065480fe93001d3"
+  },
+  "firewatch-project-backend/tests/test_m2.py": {
+    "mtime": 1792096564.688893,
+    "seen": 1794120419.3591979,
+    "ast_hash": "74b02eb6d18d5462140065c045eb30d0",
+    "semantic_hash": "74b02eb6d18d5462140065c045eb30d0"
+  },
+  "firewatch-project-backend/tests/test_publico.py": {
+    "mtime": 1792868558.8324645,
+    "seen": 1794120419.3591979,
+    "ast_hash": "6a18340fb357eef42252de451901f779",
+    "semantic_hash": "6a18340fb357eef42252de451901f779"
+  },
+  "firewatch-project-backend/tests/test_reportes.py": {
+    "mtime": 1792100211.0228467,
+    "seen": 1794120419.3591979,
+    "ast_hash": "73f85372684366c25c0442ef920336e5",
+    "semantic_hash": "73f85372684366c25c0442ef920336e5"
+  },
+  "firewatch-project-backend/tests/test_servidor.py": {
+    "mtime": 1792100211.4190674,
+    "seen": 1794120419.3591979,
+    "ast_hash": "bd7c9b57a85279f148c30078802da8e3",
+    "semantic_hash": "bd7c9b57a85279f148c30078802da8e3"
+  },
+  "firewatch-project-backend/tools/crear_ciudadano_demo.py": {
+    "mtime": 1792886695.244867,
+    "seen": 1794120419.3591979,
+    "ast_hash": "b55c8e07a548d2199e30286d615f9a07",
+    "semantic_hash": "b55c8e07a548d2199e30286d615f9a07"
+  },
+  "firewatch-project-backend/tools/generar_certificado.py": {
+    "mtime": 1792100211.8061543,
+    "seen": 1794120419.3591979,
+    "ast_hash": "de98643f190473595c15c32b208c4371",
+    "semantic_hash": "de98643f190473595c15c32b208c4371"
+  },
+  "firewatch-project-backend/tools/limpiar_pendientes.py": {
+    "mtime": 1792084211.6457372,
+    "seen": 1794120419.3591979,
+    "ast_hash": "4fbe980013cb3f9f1fb94133fcd3cce5",
+    "semantic_hash": "4fbe980013cb3f9f1fb94133fcd3cce5"
+  },
+  "firewatch-project-backend/tools/probar_carnet.py": {
+    "mtime": 1792869543.6062405,
+    "seen": 1794120419.3591979,
+    "ast_hash": "563d0f9c4ae85285b7eefc5f8f3da4d7",
+    "semantic_hash": "563d0f9c4ae85285b7eefc5f8f3da4d7"
+  },
+  "firewatch-project-backend/tools/quitar_camara.py": {
+    "mtime": 1791766768.2944617,
+    "seen": 1794120419.3591979,
+    "ast_hash": "90c6398f9da22d6c3d53a97e719a87c8",
+    "semantic_hash": "90c6398f9da22d6c3d53a97e719a87c8"
+  },
+  "firewatch-project-backend/tools/simular_camara.py": {
+    "mtime": 1791670762.3287435,
+    "seen": 1794120419.3591979,
+    "ast_hash": "40c81c864209236663323666784fbcaa",
+    "semantic_hash": "40c81c864209236663323666784fbcaa"
+  },
+  "firewatch-project-camara/backend_client.py": {
+    "mtime": 1792100220.210992,
+    "seen": 1794120419.3591979,
+    "ast_hash": "87fba72d64f56a8d4eefc1cbb28b1a91",
+    "semantic_hash": "87fba72d64f56a8d4eefc1cbb28b1a91"
+  },
+  "firewatch-project-camara/camera_config.json": {
+    "mtime": 1786250203.0,
+    "seen": 1794120419.3591979,
+    "ast_hash": "8b8c094069731aa84fc2b40b038e3a74",
+    "semantic_hash": "8b8c094069731aa84fc2b40b038e3a74"
+  },
+  "firewatch-project-camara/camera_location.py": {
+    "mtime": 1792095276.4743736,
+    "seen": 1794120419.3591979,
+    "ast_hash": "b77550b0cef72a839588dddde631aed8",
+    "semantic_hash": "b77550b0cef72a839588dddde631aed8"
+  },
+  "firewatch-project-camara/camera_manager.py": {
+    "mtime": 1792095635.061778,
+    "seen": 1794120419.3591979,
+    "ast_hash": "a2b282b2802ba522c305a7060a9beef3",
+    "semantic_hash": "a2b282b2802ba522c305a7060a9beef3"
+  },
+  "firewatch-project-camara/camera_sources.py": {
+    "mtime": 1791845438.9737933,
+    "seen": 1794120419.3591979,
+    "ast_hash": "1e3b0567d7389d8819aaa8a9838e24fb",
+    "semantic_hash": "1e3b0567d7389d8819aaa8a9838e24fb"
+  },
+  "firewatch-project-camara/main.py": {
+    "mtime": 1791471504.0,
+    "seen": 1794120419.3591979,
+    "ast_hash": "cd939b4575c4256e2bcc1a6bcbd9df9c",
+    "semantic_hash": "cd939b4575c4256e2bcc1a6bcbd9df9c"
+  },
+  "firewatch-project-camara/main_multicamera.py": {
+    "mtime": 1792100219.77276,
+    "seen": 1794120419.3591979,
+    "ast_hash": "9d7b93095396c01292ba4fd76b846ae6",
+    "semantic_hash": "9d7b93095396c01292ba4fd76b846ae6"
+  },
+  "firewatch-project-camara/tools/medir_falsas_alarmas.py": {
+    "mtime": 1792094642.551633,
+    "seen": 1794120419.3591979,
+    "ast_hash": "7de25bba6a98a0db6b70e01b482b8831",
+    "semantic_hash": "7de25bba6a98a0db6b70e01b482b8831"
+  },
+  "firewatch-project-camara/tools/medir_rendimiento.py": {
+    "mtime": 1792627055.6916845,
+    "seen": 1794120419.3591979,
+    "ast_hash": "86701e31a588e848ad2b0e1faf771c8d",
+    "semantic_hash": "86701e31a588e848ad2b0e1faf771c8d"
+  },
+  "firewatch-project-camara/tools/monitor_antirepeticion.py": {
+    "mtime": 1792627055.3636847,
+    "seen": 1794120419.3591979,
+    "ast_hash": "b53e6970608ffe02fb00300cb5eb7825",
+    "semantic_hash": "b53e6970608ffe02fb00300cb5eb7825"
+  },
+  "firewatch-project-camara/tools/probar_camara.py": {
+    "mtime": 1791845440.118579,
+    "seen": 1794120419.3591979,
+    "ast_hash": "bdc863f13bdcf18782d31b0f5c2241f6",
+    "semantic_hash": "bdc863f13bdcf18782d31b0f5c2241f6"
+  },
+  "firewatch-project-camara/tools/test_backend_client.py": {
+    "mtime": 1792100221.4427028,
+    "seen": 1794120419.3591979,
+    "ast_hash": "21d1af11218c73d79744a15eeb769b76",
+    "semantic_hash": "21d1af11218c73d79744a15eeb769b76"
+  },
+  "firewatch-project-camara/tools/test_logica_alertas.py": {
+    "mtime": 1792100221.0114708,
+    "seen": 1794120419.3591979,
+    "ast_hash": "29f263a378204e2a1b96aefdd37f1a4e",
+    "semantic_hash": "29f263a378204e2a1b96aefdd37f1a4e"
+  },
+  "firewatch-project-camara/tools/test_ubicacion.py": {
+    "mtime": 1792095277.2092478,
+    "seen": 1794120419.3591979,
+    "ast_hash": "49fc7f6e0d5714dcdd1685d248bd3242",
+    "semantic_hash": "49fc7f6e0d5714dcdd1685d248bd3242"
+  },
+  "firewatch-project-desktop/api_client.py": {
+    "mtime": 1792100223.1557734,
+    "seen": 1794120419.3591979,
+    "ast_hash": "f17f18a2b55467672c9c2d6d020c6f9f",
+    "semantic_hash": "f17f18a2b55467672c9c2d6d020c6f9f"
+  },
+  "firewatch-project-desktop/login_view.py": {
+    "mtime": 1791583922.6157215,
+    "seen": 1794120419.3591979,
+    "ast_hash": "88de317df6a5c46abf8831ceea9ed278",
+    "semantic_hash": "88de317df6a5c46abf8831ceea9ed278"
+  },
+  "firewatch-project-desktop/main.py": {
+    "mtime": 1792869608.5449598,
+    "seen": 1794120419.3591979,
+    "ast_hash": "d876b05da47e85582462548462aeac92",
+    "semantic_hash": "d876b05da47e85582462548462aeac92"
+  },
+  "firewatch-project-desktop/tests/test_escritorio.py": {
+    "mtime": 1792115575.4295352,
+    "seen": 1794120419.3591979,
+    "ast_hash": "11e87eba257c37525b2e0c48090e7f24",
+    "semantic_hash": "11e87eba257c37525b2e0c48090e7f24"
+  },
+  "firewatch-project-mapa/js/alerts-layer.js": {
+    "mtime": 1792191023.9308944,
+    "seen": 1794120419.3591979,
+    "ast_hash": "6a103195347e7490a4cadca20e7c9167",
+    "semantic_hash": "6a103195347e7490a4cadca20e7c9167"
+  },
+  "firewatch-project-mapa/js/api.js": {
+    "mtime": 1791677707.7447898,
+    "seen": 1794120419.3591979,
+    "ast_hash": "661df0c4f1754528e9ef6265b3e28f02",
+    "semantic_hash": "661df0c4f1754528e9ef6265b3e28f02"
+  },
+  "firewatch-project-mapa/js/bomberos-local.js": {
+    "mtime": 1791841071.784363,
+    "seen": 1794120419.3591979,
+    "ast_hash": "fa63973c585cd4cf27278ebc242ffa4d",
+    "semantic_hash": "fa63973c585cd4cf27278ebc242ffa4d"
+  },
+  "firewatch-project-mapa/js/chile-weather-layer.js": {
+    "mtime": 1791673888.3811867,
+    "seen": 1794120419.3591979,
+    "ast_hash": "c3c67e8c3ebd2d27865568ee423a6135",
+    "semantic_hash": "c3c67e8c3ebd2d27865568ee423a6135"
+  },
+  "firewatch-project-mapa/js/config.js": {
+    "mtime": 1791471504.0,
+    "seen": 1794120419.3591979,
+    "ast_hash": "35318c963082a911554137425d1c5a43",
+    "semantic_hash": "35318c963082a911554137425d1c5a43"
+  },
+  "firewatch-project-mapa/js/firestations-layer.js": {
+    "mtime": 1791471504.0,
+    "seen": 1794120419.3591979,
+    "ast_hash": "0c95e7dc614fba252bb74460e5cbc546",
+    "semantic_hash": "0c95e7dc614fba252bb74460e5cbc546"
+  },
+  "firewatch-project-mapa/js/fuel-grid.js": {
+    "mtime": 1791471504.0,
+    "seen": 1794120419.3591979,
+    "ast_hash": "c42533e206bff6403f6e3bf68076b49c",
+    "semantic_hash": "c42533e206bff6403f6e3bf68076b49c"
+  },
+  "firewatch-project-mapa/js/fuel-layer.js": {
+    "mtime": 1791677709.7376428,
+    "seen": 1794120419.3591979,
+    "ast_hash": "ed061b40c8caf2af2a24ca4e7df3a3d3",
+    "semantic_hash": "ed061b40c8caf2af2a24ca4e7df3a3d3"
+  },
+  "firewatch-project-mapa/js/heat-layer.js": {
+    "mtime": 1791674440.9116435,
+    "seen": 1794120419.3591979,
+    "ast_hash": "0894c985ea55c6e81c968114a9a551f7",
+    "semantic_hash": "0894c985ea55c6e81c968114a9a551f7"
+  },
+  "firewatch-project-mapa/js/hydrants-layer.js": {
+    "mtime": 1791471504.0,
+    "seen": 1794120419.3591979,
+    "ast_hash": "8c27d1b4481f96e29a794cf14aefefe9",
+    "semantic_hash": "8c27d1b4481f96e29a794cf14aefefe9"
+  },
+  "firewatch-project-mapa/js/inspector.js": {
+    "mtime": 1791677710.1085806,
+    "seen": 1794120419.3591979,
+    "ast_hash": "ba5ca94fa2ed4ed51c5f7bda26181f92",
+    "semantic_hash": "ba5ca94fa2ed4ed51c5f7bda26181f92"
+  },
+  "firewatch-project-mapa/js/local-fire-heat.js": {
+    "mtime": 1791842303.1331983,
+    "seen": 1794120419.3591979,
+    "ast_hash": "9f2496b30535d21e0862df95ecc72535",
+    "semantic_hash": "9f2496b30535d21e0862df95ecc72535"
+  },
+  "firewatch-project-mapa/js/m2-layer.js": {
+    "mtime": 1792097617.1389074,
+    "seen": 1794120419.3591979,
+    "ast_hash": "22bd82a7aea2ee1f93d209289bf1fed2",
+    "semantic_hash": "22bd82a7aea2ee1f93d209289bf1fed2"
+  },
+  "firewatch-project-mapa/js/main.js": {
+    "mtime": 1792096568.1030083,
+    "seen": 1794120419.3591979,
+    "ast_hash": "e71ab16fc8e1a62bdf5f26d8d24b91b6",
+    "semantic_hash": "e71ab16fc8e1a62bdf5f26d8d24b91b6"
+  },
+  "firewatch-project-mapa/js/map-init.js": {
+    "mtime": 1791471504.0,
+    "seen": 1794120419.3591979,
+    "ast_hash": "1b4bc4b4397b036be63fa8d7288286f1",
+    "semantic_hash": "1b4bc4b4397b036be63fa8d7288286f1"
+  },
+  "firewatch-project-mapa/js/nasa-firms-layer.js": {
+    "mtime": 1792096568.5020974,
+    "seen": 1794120419.3591979,
+    "ast_hash": "eb41ae0be1ed3185ec0c08a30b6611f0",
+    "semantic_hash": "eb41ae0be1ed3185ec0c08a30b6611f0"
+  },
+  "firewatch-project-mapa/js/national-heat.js": {
+    "mtime": 1791674438.9553266,
+    "seen": 1794120419.3591979,
+    "ast_hash": "718bff9e40dcd36b0f5b3cd0717113fb",
+    "semantic_hash": "718bff9e40dcd36b0f5b3cd0717113fb"
+  },
+  "firewatch-project-mapa/js/national.js": {
+    "mtime": 1791677708.821283,
+    "seen": 1794120419.3591979,
+    "ast_hash": "b00ea26ab64fbef07b730651bcd8dcbe",
+    "semantic_hash": "b00ea26ab64fbef07b730651bcd8dcbe"
+  },
+  "firewatch-project-mapa/js/overpass-utils.js": {
+    "mtime": 1792100224.874703,
+    "seen": 1794120419.3591979,
+    "ast_hash": "99fa933bf11992811dd5072a544c4b1f",
+    "semantic_hash": "99fa933bf11992811dd5072a544c4b1f"
+  },
+  "firewatch-project-mapa/js/routing.js": {
+    "mtime": 1791471504.0,
+    "seen": 1794120419.3591979,
+    "ast_hash": "fd747f238aeae1a7f888a235899a7855",
+    "semantic_hash": "fd747f238aeae1a7f888a235899a7855"
+  },
+  "firewatch-project-mapa/js/spread-layer.js": {
+    "mtime": 1791843777.415456,
+    "seen": 1794120419.3591979,
+    "ast_hash": "f92a0e4152ea02ac75b598dbaeae4879",
+    "semantic_hash": "f92a0e4152ea02ac75b598dbaeae4879"
+  },
+  "firewatch-project-mapa/js/spread-model.js": {
+    "mtime": 1791843242.1086204,
+    "seen": 1794120419.3591979,
+    "ast_hash": "f7d29b50468356e892462f3343108c39",
+    "semantic_hash": "f7d29b50468356e892462f3343108c39"
+  },
+  "firewatch-project-mapa/js/water-layer.js": {
+    "mtime": 1791471504.0,
+    "seen": 1794120419.3591979,
+    "ast_hash": "0e2b0d2e188fc1f7c750b5d83f8e5cbf",
+    "semantic_hash": "0e2b0d2e188fc1f7c750b5d83f8e5cbf"
+  },
+  "firewatch-project-mapa/js/weather-grid.js": {
+    "mtime": 1791471504.0,
+    "seen": 1794120419.3591979,
+    "ast_hash": "49e41005f043f49bf6254ecfa1b4865f",
+    "semantic_hash": "49e41005f043f49bf6254ecfa1b4865f"
+  },
+  "firewatch-project-mapa/js/wind-layer.js": {
+    "mtime": 1791674440.547655,
+    "seen": 1794120419.3591979,
+    "ast_hash": "ddf66ebd490529529f6bcb143937690e",
+    "semantic_hash": "ddf66ebd490529529f6bcb143937690e"
+  },
+  "firewatch-project-mapa/js/zones.js": {
+    "mtime": 1791841071.0304832,
+    "seen": 1794120419.3591979,
+    "ast_hash": "f16228e0776b97f15d26091777ed637e",
+    "semantic_hash": "f16228e0776b97f15d26091777ed637e"
+  },
+  "firewatch-project-mapa/server.py": {
+    "mtime": 1792100224.49446,
+    "seen": 1794120419.3591979,
+    "ast_hash": "1a6c8d3d525304aebd3f1a3845044c26",
+    "semantic_hash": "1a6c8d3d525304aebd3f1a3845044c26"
+  },
+  "firewatch-project-mapa/storage.py": {
+    "mtime": 1791676128.1089773,
+    "seen": 1794120419.3591979,
+    "ast_hash": "2c194554ef5a46f2c5c0236ed3a2bf4c",
+    "semantic_hash": "2c194554ef5a46f2c5c0236ed3a2bf4c"
+  },
+  "firewatch-project-mapa/tests/alerts.test.js": {
+    "mtime": 1791670669.9684436,
+    "seen": 1794120419.3591979,
+    "ast_hash": "d4ac10d3a02a367d14bd52af0968a009",
+    "semantic_hash": "d4ac10d3a02a367d14bd52af0968a009"
+  },
+  "firewatch-project-mapa/tests/fuel-grid.test.js": {
+    "mtime": 1791471504.0,
+    "seen": 1794120419.3591979,
+    "ast_hash": "0c62e1058788aeed4ea2758fb7b91b55",
+    "semantic_hash": "0c62e1058788aeed4ea2758fb7b91b55"
+  },
+  "firewatch-project-mapa/tests/m2-flow.test.js": {
+    "mtime": 1792097617.9070826,
+    "seen": 1794120419.3591979,
+    "ast_hash": "265e406254bb302457e09287acec3d3b",
+    "semantic_hash": "265e406254bb302457e09287acec3d3b"
+  },
+  "firewatch-project-mapa/tests/m2.test.js": {
+    "mtime": 1792097617.5079918,
+    "seen": 1794120419.3591979,
+    "ast_hash": "b0066d449977b8a7591c93087783c848",
+    "semantic_hash": "b0066d449977b8a7591c93087783c848"
+  },
+  "firewatch-project-mapa/tests/mvt_encode.py": {
+    "mtime": 1791471504.0,
+    "seen": 1794120419.3591979,
+    "ast_hash": "0fc0f0b7f73d36e2fd97be3759f76e64",
+    "semantic_hash": "0fc0f0b7f73d36e2fd97be3759f76e64"
+  },
+  "firewatch-project-mapa/tests/national.test.js": {
+    "mtime": 1791676131.1991036,
+    "seen": 1794120419.3591979,
+    "ast_hash": "56ed98a27e052eb2ece1a776dd629c37",
+    "semantic_hash": "56ed98a27e052eb2ece1a776dd629c37"
+  },
+  "firewatch-project-mapa/tests/overpass-proxy.test.js": {
+    "mtime": 1792100226.6798081,
+    "seen": 1794120419.3591979,
+    "ast_hash": "002ca4bdc2835cf3a02c901a301af3c5",
+    "semantic_hash": "002ca4bdc2835cf3a02c901a301af3c5"
+  },
+  "firewatch-project-mapa/tests/routing.test.js": {
+    "mtime": 1791471504.0,
+    "seen": 1794120419.3591979,
+    "ast_hash": "81996c91edcd010a386630c1b5cb4398",
+    "semantic_hash": "81996c91edcd010a386630c1b5cb4398"
+  },
+  "firewatch-project-mapa/tests/spread.test.js": {
+    "mtime": 1791672542.780972,
+    "seen": 1794120419.3591979,
+    "ast_hash": "ef674054f70e79f729f22d33e262e88f",
+    "semantic_hash": "ef674054f70e79f729f22d33e262e88f"
+  },
+  "firewatch-project-mapa/tests/test_historico.py": {
+    "mtime": 1791471504.0,
+    "seen": 1794120419.3591979,
+    "ast_hash": "ff240ad5edd3ced44c0eec8a406f1850",
+    "semantic_hash": "ff240ad5edd3ced44c0eec8a406f1850"
+  },
+  "firewatch-project-mapa/tests/test_overpass.py": {
+    "mtime": 1792100226.2695978,
+    "seen": 1794120419.3591979,
+    "ast_hash": "d408f8b61749b9b45413d4b88041b43d",
+    "semantic_hash": "d408f8b61749b9b45413d4b88041b43d"
+  },
+  "firewatch-project-mapa/tests/test_route.py": {
+    "mtime": 1791471504.0,
+    "seen": 1794120419.3591979,
+    "ast_hash": "d694fd3e2f14f128cad5528925f377d4",
+    "semantic_hash": "d694fd3e2f14f128cad5528925f377d4"
+  },
+  "firewatch-project-mapa/tests/test_storage.py": {
+    "mtime": 1791471504.0,
+    "seen": 1794120419.3591979,
+    "ast_hash": "0550124fb95c700dbf8943314a379ced",
+    "semantic_hash": "0550124fb95c700dbf8943314a379ced"
+  },
+  "firewatch-project-mapa/tests/test_trafico.py": {
+    "mtime": 1791471504.0,
+    "seen": 1794120419.3591979,
+    "ast_hash": "3b2cc0048ce0894dd44a916300e1de3a",
+    "semantic_hash": "3b2cc0048ce0894dd44a916300e1de3a"
+  },
+  "firewatch-project-mapa/tools/calibrar_indice.js": {
+    "mtime": 1791471504.0,
+    "seen": 1794120419.3591979,
+    "ast_hash": "de51c3bde65bae853b60939a29e03f42",
+    "semantic_hash": "de51c3bde65bae853b60939a29e03f42"
+  },
+  "firewatch-project-mapa/tools/calibrar_propagacion.js": {
+    "mtime": 1791843243.447062,
+    "seen": 1794120419.3591979,
+    "ast_hash": "75f8d8f5ffc5e40dfaae4ac1af3587fe",
+    "semantic_hash": "75f8d8f5ffc5e40dfaae4ac1af3587fe"
+  },
+  "firewatch-project-mapa/tools/historico.py": {
+    "mtime": 1791471504.0,
+    "seen": 1794120419.3591979,
+    "ast_hash": "892722bd3c685828564d128ec1582280",
+    "semantic_hash": "892722bd3c685828564d128ec1582280"
+  },
+  "firewatch-project-mapa/tools/ingest_bomberos.py": {
+    "mtime": 1791841072.187219,
+    "seen": 1794120419.3591979,
+    "ast_hash": "3b401c9cf5054c293fd61262ca34e691",
+    "semantic_hash": "3b401c9cf5054c293fd61262ca34e691"
+  },
+  "firewatch-project-mapa/tools/recolector.py": {
+    "mtime": 1791471504.0,
+    "seen": 1794120419.3591979,
+    "ast_hash": "265ba53aad33b63796d9dd8347a605c5",
+    "semantic_hash": "265ba53aad33b63796d9dd8347a605c5"
+  },
+  "firewatch-project-mapa/tools/trafico.py": {
+    "mtime": 1791471504.0,
+    "seen": 1794120419.3591979,
+    "ast_hash": "d1eec852ceeee2817ea511742fcc8b5e",
+    "semantic_hash": "d1eec852ceeee2817ea511742fcc8b5e"
+  },
+  "firewatch-project-movil/android/app/build.gradle": {
+    "mtime": 1793636328.9358828,
+    "seen": 1794120419.3591979,
+    "ast_hash": "73f7c9f61abc56ac88b9112bcb331f7d",
+    "semantic_hash": "73f7c9f61abc56ac88b9112bcb331f7d"
+  },
+  "firewatch-project-movil/android/app/capacitor.build.gradle": {
+    "mtime": 1793637945.0196228,
+    "seen": 1794120419.3591979,
+    "ast_hash": "569d66e3c84ab68771d4889b5e351add",
+    "semantic_hash": "569d66e3c84ab68771d4889b5e351add"
+  },
+  "firewatch-project-movil/android/app/src/androidTest/java/com/getcapacitor/myapp/ExampleInstrumentedTest.java": {
+    "mtime": 1761231276.0,
+    "seen": 1794120419.3591979,
+    "ast_hash": "fbaf7cc870c663eb52dcf218531c439d",
+    "semantic_hash": "fbaf7cc870c663eb52dcf218531c439d"
+  },
+  "firewatch-project-movil/android/app/src/main/java/cl/duoc/firewatch/MainActivity.java": {
+    "mtime": 1793636328.9348824,
+    "seen": 1794120419.3591979,
+    "ast_hash": "61611badab5c33a6a3c6bb19ba1a5c8b",
+    "semantic_hash": "61611badab5c33a6a3c6bb19ba1a5c8b"
+  },
+  "firewatch-project-movil/android/app/src/test/java/com/getcapacitor/myapp/ExampleUnitTest.java": {
+    "mtime": 1761231276.0,
+    "seen": 1794120419.3591979,
+    "ast_hash": "e91b4501c14da821682fa5c26a16d616",
+    "semantic_hash": "e91b4501c14da821682fa5c26a16d616"
+  },
+  "firewatch-project-movil/android/build.gradle": {
+    "mtime": 1788216132.0,
+    "seen": 1794120419.3591979,
+    "ast_hash": "e5f1d2316416cc59540e87130ff0bf75",
+    "semantic_hash": "e5f1d2316416cc59540e87130ff0bf75"
+  },
+  "firewatch-project-movil/android/capacitor.settings.gradle": {
+    "mtime": 1793637945.0186236,
+    "seen": 1794120419.3591979,
+    "ast_hash": "5ce14aff526b03b1c40f73291a9f5c84",
+    "semantic_hash": "5ce14aff526b03b1c40f73291a9f5c84"
+  },
+  "firewatch-project-movil/android/gradlew": {
+    "mtime": 1788216132.0,
+    "seen": 1794120419.3591979,
+    "ast_hash": "0f777a49c656b3aba9ed0634916e8b4c",
+    "semantic_hash": "0f777a49c656b3aba9ed0634916e8b4c"
+  },
+  "firewatch-project-movil/android/settings.gradle": {
+    "mtime": 1788205431.0,
+    "seen": 1794120419.3591979,
+    "ast_hash": "f6cd925b3f859e23c3d819fe2459e0e4",
+    "semantic_hash": "f6cd925b3f859e23c3d819fe2459e0e4"
+  },
+  "firewatch-project-movil/android/variables.gradle": {
+    "mtime": 1788216132.0,
+    "seen": 1794120419.3591979,
+    "ast_hash": "d1e86fb0649ce4226bfb023e806aa6d8",
+    "semantic_hash": "d1e86fb0649ce4226bfb023e806aa6d8"
+  },
+  "firewatch-project-movil/capacitor.config.json": {
+    "mtime": 1792869939.5936437,
+    "seen": 1794120419.3591979,
+    "ast_hash": "29ce9abb1ed087b29a7ef4720380a34f",
+    "semantic_hash": "29ce9abb1ed087b29a7ef4720380a34f"
+  },
+  "firewatch-project-movil/package.json": {
+    "mtime": 1792869940.5593483,
+    "seen": 1794120419.3591979,
+    "ast_hash": "f597176328fada4b318051c74342d4c2",
+    "semantic_hash": "f597176328fada4b318051c74342d4c2"
+  },
+  "firewatch-project-movil/src/App.jsx": {
+    "mtime": 1792869941.1465187,
+    "seen": 1794120419.3591979,
+    "ast_hash": "f4e671385500740e934c23be58281761",
+    "semantic_hash": "f4e671385500740e934c23be58281761"
+  },
+  "firewatch-project-movil/src/api.js": {
+    "mtime": 1792869941.4658422,
+    "seen": 1794120419.3591979,
+    "ast_hash": "9cb8d41fa01b67836190560c5f13b96a",
+    "semantic_hash": "9cb8d41fa01b67836190560c5f13b96a"
+  },
+  "firewatch-project-movil/src/components/CamaraVista.jsx": {
+    "mtime": 1792869942.6429071,
+    "seen": 1794120419.3591979,
+    "ast_hash": "175dfc284d97023d9fe6880d077c8902",
+    "semantic_hash": "175dfc284d97023d9fe6880d077c8902"
+  },
+  "firewatch-project-movil/src/components/FotoCarnet.jsx": {
+    "mtime": 1793637874.6630313,
+    "seen": 1794120419.3591979,
+    "ast_hash": "2297e77c7e087974f8e3049546f520da",
+    "semantic_hash": "2297e77c7e087974f8e3049546f520da"
+  },
+  "firewatch-project-movil/src/main.jsx": {
+    "mtime": 1792869941.7766397,
+    "seen": 1794120419.3591979,
+    "ast_hash": "6f3bb2788fe27d58bc7ba174d73ab53d",
+    "semantic_hash": "6f3bb2788fe27d58bc7ba174d73ab53d"
+  },
+  "firewatch-project-movil/src/pages/Camara.jsx": {
+    "mtime": 1792869943.2764027,
+    "seen": 1794120419.3591979,
+    "ast_hash": "962ef498e968a465c9cfbe3709b5fd1c",
+    "semantic_hash": "962ef498e968a465c9cfbe3709b5fd1c"
+  },
+  "firewatch-project-movil/src/pages/Cuenta.jsx": {
+    "mtime": 1792869943.5519922,
+    "seen": 1794120419.3591979,
+    "ast_hash": "f7494616320cd0ba0399b7ff202a6068",
+    "semantic_hash": "f7494616320cd0ba0399b7ff202a6068"
+  },
+  "firewatch-project-movil/src/pages/Login.jsx": {
+    "mtime": 1792869943.8092153,
+    "seen": 1794120419.3591979,
+    "ast_hash": "130619addce041c2de046e07e649252e",
+    "semantic_hash": "130619addce041c2de046e07e649252e"
+  },
+  "firewatch-project-movil/src/pages/Registro.jsx": {
+    "mtime": 1792869944.0944984,
+    "seen": 1794120419.3591979,
+    "ast_hash": "4454d6286ffb2c573588233faf079f0d",
+    "semantic_hash": "4454d6286ffb2c573588233faf079f0d"
+  },
+  "firewatch-project-movil/src/pages/Reportes.jsx": {
+    "mtime": 1792869944.3900187,
+    "seen": 1794120419.3591979,
+    "ast_hash": "b0cb6829d6d887537e83af1cf85ac883",
+    "semantic_hash": "b0cb6829d6d887537e83af1cf85ac883"
+  },
+  "firewatch-project-movil/src/rut.js": {
+    "mtime": 1792869942.081033,
+    "seen": 1794120419.3591979,
+    "ast_hash": "a817b23145ad285ca0fe317a23593c2b",
+    "semantic_hash": "a817b23145ad285ca0fe317a23593c2b"
+  },
+  "firewatch-project-movil/tests/rut.test.js": {
+    "mtime": 1792869944.68529,
+    "seen": 1794120419.3591979,
+    "ast_hash": "bea90efba71a8059117b95d36cab7255",
+    "semantic_hash": "bea90efba71a8059117b95d36cab7255"
+  },
+  "firewatch-project-movil/tools/preparar-android.mjs": {
+    "mtime": 1792869945.1074207,
+    "seen": 1794120419.3591979,
+    "ast_hash": "f08cd5efb6e28109221410528e0cb68b",
+    "semantic_hash": "f08cd5efb6e28109221410528e0cb68b"
+  },
+  "firewatch-project-movil/vite.config.js": {
+    "mtime": 1792869940.838658,
+    "seen": 1794120419.3591979,
+    "ast_hash": "19630ab81c2b3f706e2a2e516953fa76",
+    "semantic_hash": "19630ab81c2b3f706e2a2e516953fa76"
+  },
+  "firewatch-project-web/web/publico/app.js": {
+    "mtime": 1792710744.6598625,
+    "seen": 1794120419.3591979,
+    "ast_hash": "16be1b5fb12c5249d295ebf996e51305",
+    "semantic_hash": "16be1b5fb12c5249d295ebf996e51305"
+  },
+  "Claude outputs/FireWatch_resumen_de_la_sesion.md": {
+    "mtime": 1790987932.1569023,
+    "seen": 1794120419.3591979,
+    "ast_hash": "18b738de4a1e04ef94a05796fefc16c0",
+    "semantic_hash": "18b738de4a1e04ef94a05796fefc16c0"
+  },
+  "Documentacion/README.md": {
+    "mtime": 1791862337.3521483,
+    "seen": 1794120419.3591979,
+    "ast_hash": "827ad19c480dd4370203b6f6f1b6d6d5",
+    "semantic_hash": "827ad19c480dd4370203b6f6f1b6d6d5"
+  },
+  "FireMap/README.md": {
+    "mtime": 1792715889.416582,
+    "seen": 1794120419.3591979,
+    "ast_hash": "b84422e88adcd8ceafac561f4d55d39a",
+    "semantic_hash": "b84422e88adcd8ceafac561f4d55d39a"
+  },
+  "FireMap/index.html": {
+    "mtime": 1792868557.727654,
+    "seen": 1794120419.3591979,
+    "ast_hash": "a0b3133efdcfd0ebf11dbe086c3dd771",
+    "semantic_hash": "a0b3133efdcfd0ebf11dbe086c3dd771"
+  },
+  "GUIA_MONTAJE_DEMO.md": {
+    "mtime": 1793640352.8639605,
+    "seen": 1794120419.3591979,
+    "ast_hash": "092c44208941040724b66adaa3f4dc9b",
+    "semantic_hash": "092c44208941040724b66adaa3f4dc9b"
+  },
+  "INICIAR_FIREWATCH.txt": {
+    "mtime": 1794008614.4603658,
+    "seen": 1794120419.3591979,
+    "ast_hash": "b29917bbd681781aa5d310fb88ec7758",
+    "semantic_hash": "b29917bbd681781aa5d310fb88ec7758"
+  },
+  "evaluacion_modelos/README.md": {
+    "mtime": 1792100227.5101707,
+    "seen": 1794120419.3591979,
+    "ast_hash": "d1fa81dc43c81a692a657cb252039d26",
+    "semantic_hash": "d1fa81dc43c81a692a657cb252039d26"
+  },
+  "firewatch-project-backend/CONTRATO_API.md": {
+    "mtime": 1792869544.195969,
+    "seen": 1794120419.3591979,
+    "ast_hash": "99fda67d509360ce922ac96e04dd1942",
+    "semantic_hash": "99fda67d509360ce922ac96e04dd1942"
+  },
+  "firewatch-project-backend/README.md": {
+    "mtime": 1792869938.707599,
+    "seen": 1794120419.3591979,
+    "ast_hash": "05da235f17870041a795f0d8d849623e",
+    "semantic_hash": "05da235f17870041a795f0d8d849623e"
+  },
+  "firewatch-project-backend/requirements.txt": {
+    "mtime": 1792869543.9055347,
+    "seen": 1794120419.3591979,
+    "ast_hash": "eb67c11ef329b8c1ced2452a12733800",
+    "semantic_hash": "eb67c11ef329b8c1ced2452a12733800"
+  },
+  "firewatch-project-camara/GUIA_DUENO_CAMARA.md": {
+    "mtime": 1792100222.3002126,
+    "seen": 1794120419.3591979,
+    "ast_hash": "a6c86d078aaefbbd14d26e3245b5e349",
+    "semantic_hash": "a6c86d078aaefbbd14d26e3245b5e349"
+  },
+  "firewatch-project-camara/README.md": {
+    "mtime": 1792100221.8879888,
+    "seen": 1794120419.3591979,
+    "ast_hash": "79bc35bc6c0f1d983e69923362d8caef",
+    "semantic_hash": "79bc35bc6c0f1d983e69923362d8caef"
+  },
+  "firewatch-project-camara/informe_antirepeticion_20261022_001135.md": {
+    "mtime": 1792639417.900069,
+    "seen": 1794120419.3591979,
+    "ast_hash": "9805e702783e77f896714e870285660f",
+    "semantic_hash": "9805e702783e77f896714e870285660f"
+  },
+  "firewatch-project-camara/requirements.txt": {
+    "mtime": 1792100222.6919744,
+    "seen": 1794120419.3591979,
+    "ast_hash": "6f44f82a45c8cc40040e0584d435b66e",
+    "semantic_hash": "6f44f82a45c8cc40040e0584d435b66e"
+  },
+  "firewatch-project-desktop/README.md": {
+    "mtime": 1792115575.8347003,
+    "seen": 1794120419.3591979,
+    "ast_hash": "d029fd9313c0d8b2fc9d37be945124b3",
+    "semantic_hash": "d029fd9313c0d8b2fc9d37be945124b3"
+  },
+  "firewatch-project-desktop/requirements.txt": {
+    "mtime": 1791583923.468735,
+    "seen": 1794120419.3591979,
+    "ast_hash": "2ee861d1407cd3baae80c01e620668c5",
+    "semantic_hash": "2ee861d1407cd3baae80c01e620668c5"
+  },
+  "firewatch-project-mapa/METODOLOGIA.md": {
+    "mtime": 1791850923.4664545,
+    "seen": 1794120419.3591979,
+    "ast_hash": "e128578d135c43ef27f79bdf9b6ab351",
+    "semantic_hash": "e128578d135c43ef27f79bdf9b6ab351"
+  },
+  "firewatch-project-mapa/README.md": {
+    "mtime": 1792100225.8123624,
+    "seen": 1794120419.3591979,
+    "ast_hash": "7cb61e26220e02c93f857287b828695d",
+    "semantic_hash": "7cb61e26220e02c93f857287b828695d"
+  },
+  "firewatch-project-mapa/index.html": {
+    "mtime": 1792100225.3639886,
+    "seen": 1794120419.3591979,
+    "ast_hash": "b3b1618d9e59a0dcf1a0e113a6867c9f",
+    "semantic_hash": "b3b1618d9e59a0dcf1a0e113a6867c9f"
+  },
+  "firewatch-project-movil/README.md": {
+    "mtime": 1792869939.3063676,
+    "seen": 1794120419.3591979,
+    "ast_hash": "2c4f95ed41cc621426f50070fe8ad8df",
+    "semantic_hash": "2c4f95ed41cc621426f50070fe8ad8df"
+  },
+  "firewatch-project-movil/index.html": {
+    "mtime": 1792869939.8853364,
+    "seen": 1794120419.3591979,
+    "ast_hash": "a595ae43cef6009f53742151b33b722d",
+    "semantic_hash": "a595ae43cef6009f53742151b33b722d"
+  },
+  "firewatch-project-web/README.md": {
+    "mtime": 1791471504.0,
+    "seen": 1794120419.3591979,
+    "ast_hash": "5285dbbb1b3cc82d167c8f8235c846cf",
+    "semantic_hash": "5285dbbb1b3cc82d167c8f8235c846cf"
+  },
+  "firewatch-project-web/web/publico/index.html": {
+    "mtime": 1792710743.8576772,
+    "seen": 1794120419.3591979,
+    "ast_hash": "be0d33512c8868b4681329fa932af58b",
+    "semantic_hash": "be0d33512c8868b4681329fa932af58b"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "appId": "cl.duoc.firewatch",
+  "appName": "FireWatch",
+  "webDir": "dist",
+  "server": { "androidScheme": "https" },
+  "android": { "allowMixedContent": false }
+}

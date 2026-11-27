@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FireWatch — Detección temprana de incendios forestales</title>
+  <meta name="description" content="Sistema de detección temprana de incendios forestales con visión por computador. Proyecto de título, Ingeniería Informática, Duoc UC.">
+  
+  <!-- Tipografías -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  
+  <!-- Estilos externos -->
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <div class="brand"><span class="brand-mark"></span>FireWatch</div>
+    
+    <!-- Botón de Hamburguesa -->
+    <button class="hamburger" id="hamburger" aria-label="Abrir menú">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <div class="nav-links" id="nav-links">
+      <a href="./index.html">Inicio</a>
+      <a href="./descarga.html">Descarga</a>
+      <a href="./test_ensemble.html">Prueba</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="inicio">
+  <div class="wrap hero-inner hero-grid">
+    <!-- Columna Izquierda: Texto e información -->
+    <div class="hero-text">
+      <div class="eyebrow"><span class="dot"></span>Proyecto de título · Ingeniería Informática</div>
+      <h1>Detección temprana de <em>incendios forestales</em> con visión por computador</h1>
+      <p>
+        FireWatch busca mitigar los daños provocados por incendios, ya sea en lugares urbanos como rurales y poder prevenir grandes catastrofes ocacionadas por este mismo. 
+      </p>
+      
+      <div class="cta-row">
+        <a href="#funciona" class="btn btn-primary">Cómo funciona →</a>
+        <a href="#resultados" class="btn btn-ghost">Ver resultados</a>
+      </div>
+    </div>
+
+    <!-- Columna Derecha: Carrusel de Fotos -->
+    <div class="hero-carousel">
+      <div class="carousel-container">
+        <div class="carousel-track" id="carouselTrack">
+          <div class="carousel-slide"><img src="../images/3914af09-ad7b-4459-aeaf-fa9c09e8ec7b.png" alt="Detección 1"></div>
+          <div class="carousel-slide"><img src="../images/6ac5a04d-c168-401c-9ea6-0d1566b8b9ed.png" alt="Detección 2"></div>
+          <div class="carousel-slide"><img src="https://picsum.photos/800/500?random=3" alt="Detección 3"></div>
+        </div>
+        <!-- Botones de navegación -->
+        <button class="carousel-btn prev" id="prevBtn" aria-label="Anterior">❮</button>
+        <button class="carousel-btn next" id="nextBtn" aria-label="Siguiente">❯</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section id="funciona">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="section-eyebrow">Como funciona</div>
+      <h2>De la cámara a la alerta</h2>
+      <p>Cuatro pasos.</p>
+    </div>
+    <div class="pipeline">
+      <div class="pstep">
+        <div class="pnum">01</div>
+        <div>
+          <h3>Captura</h3>
+          <p>Las cámara vinculadas con el program observan a tiempo real si hay indicios de incendios o humo gracias a 2 modelos de IA.</p>
+        </div>
+      </div>
+      <div class="pstep">
+        <div class="pnum">02</div>
+        <div>
+          <h3>Alerta</h3>
+          <p>Si se detecta una alerta de fuego o humo, se le enviara un mensaje a las 3 estaciones de bomberos mas cercanas con una imagen adjunta.</p>
+        </div>
+      </div>
+      <div class="pstep">
+        <div class="pnum">03</div>
+        <div>
+          <h3>Interpretación</h3>
+          <p>En las estaciones de bomberos se puede determinar si existe inicios de incendios, en caso de que se determine que si, bomberos acudira al lugar.</p>
+        </div>
+      </div>
+      <div class="pstep">
+        <div class="pnum">04</div>
+        <div>
+          <h3>Ayuda de Bomberos</h3>
+          <p>Bomberos constara con una ayuda para determinar el peligro del incendio, dependiendo de la gravedad se crearan medidas de mitigación.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="resultados">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="section-eyebrow">Entrenamiento</div>
+      <h2>Resultados de validación</h2>
+      <p>Cada modelo se entrenó por fases, combinando datasets públicos de incendios reales con casos de falsos positivos (nubes, niebla, luces de ciudad) para reducir falsas alarmas.</p>
+    </div>
+
+    <div class="metric-grid">
+      <div class="metric-card">
+        <div class="m-label"><span class="m-swatch" style="background:var(--red);"></span>Modelo A — Fuego</div>
+        <div class="metric-row"><span class="k">Precisión</span><span class="v">0.80</span></div>
+        <div class="metric-row"><span class="k">Recall</span><span class="v">0.81</span></div>
+        <div class="metric-row"><span class="k">mAP@50</span><span class="v">0.89</span></div>
+      </div>
+      <div class="metric-card">
+        <div class="m-label"><span class="m-swatch" style="background:var(--ember);"></span>Modelo B — Humo</div>
+        <div class="metric-row"><span class="k">Precisión</span><span class="v">0.99</span></div>
+        <div class="metric-row"><span class="k">Recall</span><span class="v">0.99</span></div>
+        <div class="metric-row"><span class="k">mAP@50</span><span class="v">0.99</span></div>
+      </div>
+    </div>
+
+    <div class="note-box">
+      <strong>Estado del proyecto:</strong> los modelos están en fase de validación con condiciones reales (luz diurna, fuego real) antes de considerarse listos para despliegue. Las métricas de Modelo B se están revisando frente a casos difíciles como vapor de agua, que aún no forman parte del set de entrenamiento.
+    </div>
+  </div>
+</section>
+
+<section id="equipo">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="section-eyebrow">Autoría</div>
+      <h2>Sobre el proyecto</h2>
+    </div>
+    <div class="team-card">
+      <div class="team-avatar">BM</div>
+      <div class="team-info">
+        <h3>Benjamín I. Morales Madrid</h3>
+        <p>Ingeniería Informática · Duoc UC, sede San Joaquín</p>
+        <p>Proyecto de título — 2025</p>
+      </div>
+      <div class="team-avatar">NV</div>
+      <div class="team-info">
+        <h3>Nicolas Navarro</h3>
+        <p>Ingeniería Informática · Duoc UC, sede San Joaquín</p>
+        <p>Proyecto de título — 2025</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  FireWatch · Proyecto de título · Duoc UC San Joaquín · 2025
+</footer>
+
+
+<!-- ... resto del contenido ... -->
+
+<script>
+  const hamburger = document.getElementById('hamburger');
+  const navLinks = document.getElementById('nav-links');
+
+  // Abrir / Cerrar al hacer clic en el botón
+  hamburger.addEventListener('click', () => {
+    navLinks.classList.toggle('active');
+  });
+
+  // Cerrar el menú automáticamente al hacer clic en cualquier enlace
+  document.querySelectorAll('.nav-links a').forEach(link => {
+    link.addEventListener('click', () => {
+      navLinks.classList.remove('active');
+    });
+  });
+</script>
+
+<script>
+  const track = document.getElementById('carouselTrack');
+  const slides = document.querySelectorAll('.carousel-slide');
+  const prevBtn = document.getElementById('prevBtn');
+  const nextBtn = document.getElementById('nextBtn');
+
+  let currentIndex = 0;
+
+  function updateCarousel() {
+    track.style.transform = `translateX(-${currentIndex * 100}%)`;
+  }
+
+  nextBtn.addEventListener('click', () => {
+    currentIndex = (currentIndex + 1) % slides.length;
+    updateCarousel();
+  });
+
+  prevBtn.addEventListener('click', () => {
+    currentIndex = (currentIndex - 1 + slides.length) % slides.length;
+    updateCarousel();
+  });
+
+  // Avance automático cada 4 segundos
+  setInterval(() => {
+    currentIndex = (currentIndex + 1) % slides.length;
+    updateCarousel();
+  }, 4000);
+</script>
+
+</body>
+</html>

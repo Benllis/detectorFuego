@@ -1,0 +1,30 @@
+# Exclusiones graphify
+node_modules/
+.venv*/
+venv/
+dist/
+*-dist/
+build/
+.gradle/
+# audio
+*.mp3
+*.wav
+*.ogg
+*.flac
+*.m4a
+*.aac
+*.opus
+*.wma
+*.aiff
+# video
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.webm
+*.wmv
+*.flv
+*.m4v
+Videos de prueba/
+
+**/android/app/src/main/res/
